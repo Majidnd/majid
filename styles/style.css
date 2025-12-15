@@ -21,7 +21,7 @@ table,th,td{
 	
 }
 
-section.card {
+section {
     margin: 20px;
 }
 nav a  {
@@ -30,4 +30,5 @@ nav a  {
 nav li  {
 	list-style : none;	
 }
+
 
